@@ -30,6 +30,26 @@ export default function Projects() {
         lead="Public repositories from my GitHub. Previews are conceptual illustrations, not screenshots — every description comes from the repository itself."
       />
 
+      <button
+        type="button"
+        onClick={() => setIdeaOpen(true)}
+        aria-haspopup="dialog"
+        className="group mt-12 flex w-full flex-col items-center justify-between gap-4 rounded-card border border-dashed border-white/20 p-6 text-center transition hover:border-cyan/60 hover:bg-cyan/4 sm:flex-row sm:px-8 sm:text-left"
+      >
+        <div className="flex flex-col items-center gap-4 sm:flex-row">
+          <span className="grid size-12 shrink-0 place-items-center rounded-full border border-white/15 font-display text-xl text-cyan transition group-hover:scale-110 group-hover:shadow-[0_0_24px_-4px_rgb(101_231_255/.8)]">
+            +
+          </span>
+          <div className="flex flex-col gap-1">
+            <span className="font-display text-lg">Next experiment</span>
+            <span className="text-sm text-mist">
+              Got an idea for what I should build? Suggest it here.
+            </span>
+          </div>
+        </div>
+        <span className="shrink-0 font-mono text-xs text-cyan">Suggest an idea →</span>
+      </button>
+
       <section className="mt-16" aria-labelledby="all-title">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <h2 id="all-title" className="font-display text-2xl font-medium tracking-tight">
@@ -64,23 +84,6 @@ export default function Projects() {
         </div>
 
         <div className="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-          {!tag && (
-            <button
-              type="button"
-              onClick={() => setIdeaOpen(true)}
-              aria-haspopup="dialog"
-              className="group flex min-h-72 flex-col items-center justify-center gap-4 rounded-card border border-dashed border-white/20 p-8 text-center transition hover:border-cyan/60 hover:bg-cyan/4"
-            >
-              <span className="grid size-12 place-items-center rounded-full border border-white/15 font-display text-xl text-cyan transition group-hover:scale-110 group-hover:shadow-[0_0_24px_-4px_rgb(101_231_255/.8)]">
-                +
-              </span>
-              <span className="font-display text-lg">Next experiment</span>
-              <span className="max-w-[16rem] text-sm text-mist">
-                Got an idea for what I should build? Suggest it here.
-              </span>
-              <span className="font-mono text-xs text-cyan">Suggest an idea →</span>
-            </button>
-          )}
           {shown.map((p) => (
             <ProjectCard key={p.slug} project={p} />
           ))}
