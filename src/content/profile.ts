@@ -13,5 +13,5 @@ export const PROFILE = {
    * deliver messages to the inbox it was created for. While empty, the idea box falls back to the
    * visitor's email app (mailto).
    */
-  web3formsKey: "",
+  web3formsKey: "e15b2ddc-d432-48e7-b947-46a8bf3c4fd0",
 };
