@@ -57,7 +57,7 @@ export default function About() {
             {INTERESTS.map((i) => (
               <li
                 key={i}
-                className="rounded-full border border-white/12 bg-white/[0.03] px-4 py-2 text-sm text-ice"
+                className="rounded-full border border-white/12 bg-white/3 px-4 py-2 text-sm text-ice"
               >
                 {i}
               </li>
@@ -66,14 +66,14 @@ export default function About() {
         </div>
 
         <aside className="space-y-6 lg:col-span-5">
-          <div className="relative overflow-hidden rounded-panel border border-white/10 bg-gradient-to-br from-graphite to-ink p-8 shadow-card">
+          <div className="relative overflow-hidden rounded-panel border border-white/10 bg-linear-to-br from-graphite to-ink p-8 shadow-card">
             <div
               aria-hidden
               className="absolute inset-0 bg-[radial-gradient(70%_60%_at_80%_0%,rgb(121_104_255/.35),transparent_70%)]"
             />
             <div
               aria-hidden
-              className="absolute inset-0 opacity-40 [background-image:linear-gradient(rgb(255_255_255/.06)_1px,transparent_1px),linear-gradient(90deg,rgb(255_255_255/.06)_1px,transparent_1px)] [background-size:32px_32px] [mask-image:radial-gradient(circle_at_50%_40%,#000,transparent_75%)]"
+              className="absolute inset-0 opacity-40 bg-[linear-gradient(rgb(255_255_255/.06)_1px,transparent_1px),linear-gradient(90deg,rgb(255_255_255/.06)_1px,transparent_1px)] bg-size-[32px_32px] mask-[radial-gradient(circle_at_50%_40%,#000,transparent_75%)]"
             />
             <div className="relative flex aspect-[4/4.2] flex-col justify-between">
               <div className="flex items-start justify-between">
@@ -84,7 +84,7 @@ export default function About() {
               </div>
               <div className="relative grid flex-1 place-items-center">
                 <BoltIcon className="size-40 text-cyan drop-shadow-[0_0_30px_rgb(101_231_255/.7)]" />
-                <span className="absolute font-display text-[7.5rem] font-semibold tracking-tighter text-ice/[0.06]">
+                <span className="absolute font-display text-[7.5rem] font-semibold tracking-tighter text-ice/6">
                   MO
                 </span>
               </div>

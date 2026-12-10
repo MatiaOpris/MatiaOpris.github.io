@@ -22,15 +22,15 @@ export default function Contact() {
   ];
 
   return (
-    <div className={`${container} flex min-h-[100svh] flex-col justify-center pt-32 pb-8`}>
+    <div className={`${container} flex min-h-svh flex-col justify-center pt-32 pb-8`}>
       <p className="flex items-center gap-3 font-mono text-xs tracking-[0.18em] text-cyan uppercase">
         <span className="text-dim">06</span>
-        <span aria-hidden className="h-px w-8 bg-gradient-to-r from-cyan to-transparent" />
+        <span aria-hidden className="h-px w-8 bg-linear-to-r from-cyan to-transparent" />
         Contact
       </p>
       <h1 className="mt-6 max-w-4xl font-display text-[clamp(2.2rem,6.4vw,5.2rem)] leading-[1.04] font-medium tracking-[-0.03em] text-balance">
         Have something{" "}
-        <span className="bg-gradient-to-r from-cyan via-white to-violet-soft bg-clip-text text-transparent">
+        <span className="bg-linear-to-r from-cyan via-white to-violet-soft bg-clip-text text-transparent">
           interesting
         </span>{" "}
         in mind?

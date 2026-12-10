@@ -22,7 +22,7 @@ export default function ProjectCard({ project: p }: { project: Project }) {
       onPointerMove={trackPointer}
       className="spotlight group relative flex flex-col overflow-hidden rounded-card border border-white/10 bg-panel shadow-card transition duration-300 hover:-translate-y-1 hover:border-cyan/40"
     >
-      <ProjectVisual kind={p.visual} className="aspect-[16/10]" />
+      <ProjectVisual kind={p.visual} className="aspect-16/10" />
 
       <div className="relative flex flex-1 flex-col p-6">
         <p className="font-mono text-[11px] tracking-[0.14em] text-cyan uppercase">{p.category}</p>

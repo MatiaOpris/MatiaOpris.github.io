@@ -14,14 +14,14 @@ export default function Home() {
     <>
       <section
         ref={hero}
-        className="relative flex min-h-[100svh] items-center overflow-hidden pt-28 pb-24 lg:pt-24"
+        className="relative flex min-h-svh items-center overflow-hidden pt-28 pb-24 lg:pt-24"
       >
         <div className={`${container} relative grid items-center gap-8 lg:grid-cols-12`}>
           {/* Decorative art: behind the text on desktop, stacked above the heading on mobile. */}
           <EnergyCore className="pointer-events-none mx-auto aspect-square w-[min(72vw,300px)] lg:absolute lg:top-1/2 lg:right-4 lg:mx-0 lg:w-[min(46vw,640px)] lg:-translate-y-1/2" />
 
           <div className="relative z-10 lg:col-span-8 xl:col-span-7">
-            <p className="inline-flex max-w-full items-center gap-3 rounded-full border border-white/10 bg-white/[0.03] py-2 pr-4 pl-3 font-mono text-[11px] tracking-[0.16em] text-mist uppercase">
+            <p className="inline-flex max-w-full items-center gap-3 rounded-full border border-white/10 bg-white/3 py-2 pr-4 pl-3 font-mono text-[11px] tracking-[0.16em] text-mist uppercase">
               <span
                 aria-hidden
                 className="size-2 shrink-0 rounded-full bg-volt shadow-[0_0_12px_#B8FF65]"
@@ -30,7 +30,7 @@ export default function Home() {
             </p>
 
             {/* One block per sentence keeps the three lines separate at every width. */}
-            <h1 className="mt-8 font-display text-[clamp(1.7rem,3.35vw,3.1rem)] leading-[1.12] font-medium tracking-[-0.025em] text-balance">
+            <h1 className="mt-8 font-display text-[clamp(1.7rem,3.35vw,3.1rem)] leading-[1.12] font-medium tracking-tight text-balance">
               <span className="block">
                 Learning what I&apos;m{" "}
                 <span className="text-cyan [text-shadow:0_0_36px_rgb(101_231_255/.45)]">
@@ -85,7 +85,7 @@ export default function Home() {
         >
           <span className="font-mono text-[10px] tracking-[0.3em] text-dim uppercase">Scroll</span>
           <span className="relative h-10 w-px bg-white/15">
-            <span className="scroll-dot absolute -top-0.5 -left-[1.5px] size-1 rounded-full bg-cyan shadow-[0_0_8px_#65E7FF]" />
+            <span className="scroll-dot absolute -top-0.5 left-[-1.5px] size-1 rounded-full bg-cyan shadow-[0_0_8px_#65E7FF]" />
           </span>
         </div>
       </section>
@@ -110,7 +110,7 @@ export default function Home() {
             <li key={p.slug}>
               <a
                 href={`#/projects/${p.slug}`}
-                className="group relative grid gap-x-8 gap-y-4 px-6 py-8 transition-colors hover:bg-cyan/[0.04] focus-visible:bg-cyan/[0.04] md:grid-cols-[3.5rem_1.1fr_1.6fr_auto] md:items-center md:px-8 md:py-7"
+                className="group relative grid gap-x-8 gap-y-4 px-6 py-8 transition-colors hover:bg-cyan/4 focus-visible:bg-cyan/4 md:grid-cols-[3.5rem_1.1fr_1.6fr_auto] md:items-center md:px-8 md:py-7"
               >
                 <span
                   aria-hidden
@@ -138,7 +138,7 @@ export default function Home() {
       </section>
 
       <section className={`${container} py-12`}>
-        <div className="relative overflow-hidden rounded-panel border border-white/10 bg-gradient-to-br from-graphite/70 to-ink p-8 md:p-14">
+        <div className="relative overflow-hidden rounded-panel border border-white/10 bg-linear-to-br from-graphite/70 to-ink p-8 md:p-14">
           <div
             aria-hidden
             className="absolute -top-24 -right-24 size-80 rounded-full bg-violet/25 blur-3xl"

@@ -62,7 +62,7 @@ export default function TransitionOverlay() {
     <div
       aria-hidden
       key={runId}
-      className="pointer-events-none fixed inset-0 z-[100] overflow-hidden"
+      className="pointer-events-none fixed inset-0 z-100 overflow-hidden"
     >
       <LightningLayers bolt={bolt} />
     </div>

@@ -59,7 +59,7 @@ export default function Nav() {
 
   return (
     <header className="fixed inset-x-0 top-0 z-50">
-      <div className="mx-auto max-w-[1240px] px-3 pt-3 md:px-8 md:pt-4">
+      <div className="mx-auto max-w-310 px-3 pt-3 md:px-8 md:pt-4">
         <nav
           aria-label="Primary"
           className="flex h-14 items-center justify-between rounded-full border border-white/10 bg-obsidian/75 pr-2 pl-2 shadow-[0_20px_50px_-30px_#000] backdrop-blur-xl"
@@ -82,7 +82,7 @@ export default function Nav() {
                 className="absolute inset-y-0 my-auto h-10 rounded-full border border-cyan/25 bg-cyan/10 transition-[left,width] duration-300 ease-out"
                 style={{ left: indicator.left, width: indicator.width }}
               >
-                <span className="absolute inset-x-5 -bottom-px h-px bg-gradient-to-r from-transparent via-cyan to-transparent" />
+                <span className="absolute inset-x-5 -bottom-px h-px bg-linear-to-r from-transparent via-cyan to-transparent" />
               </span>
             )}
             {NAV.map((item, i) => (
@@ -114,7 +114,7 @@ export default function Nav() {
               aria-controls="mobile-menu"
               aria-label={menuOpen ? "Close menu" : "Open menu"}
               onClick={() => setMenuOpen((open) => !open)}
-              className="grid size-11 place-items-center rounded-full border border-white/10 bg-white/[0.04] text-ice transition hover:border-cyan/60 lg:hidden"
+              className="grid size-11 place-items-center rounded-full border border-white/10 bg-white/4 text-ice transition hover:border-cyan/60 lg:hidden"
             >
               {menuOpen ? <CloseIcon /> : <MenuIcon />}
             </button>

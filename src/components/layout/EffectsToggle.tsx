@@ -19,12 +19,12 @@ export default function EffectsToggle() {
         "group relative grid size-10 place-items-center rounded-full border transition duration-200",
         effects
           ? "border-cyan/40 bg-cyan/10 text-cyan shadow-[0_0_18px_-4px_rgb(101_231_255/.7)] hover:bg-cyan/20"
-          : "border-white/10 bg-white/[0.03] text-dim hover:border-white/25 hover:text-mist",
+          : "border-white/10 bg-white/3 text-dim hover:border-white/25 hover:text-mist",
       )}
     >
       <BoltIcon
         className={cx(
-          "size-[18px] transition",
+          "size-4.5 transition",
           effects && "drop-shadow-[0_0_6px_rgb(101_231_255/.9)]",
         )}
       />

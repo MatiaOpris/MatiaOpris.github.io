@@ -54,7 +54,7 @@ export default function Tech() {
               e.preventDefault();
               document.getElementById(c.id)?.scrollIntoView({ behavior: "smooth", block: "start" });
             }}
-            className="min-h-10 shrink-0 rounded-full border border-white/12 bg-white/[0.03] px-4 py-2 font-mono text-xs text-mist transition hover:border-cyan/50 hover:text-ice"
+            className="min-h-10 shrink-0 rounded-full border border-white/12 bg-white/3 px-4 py-2 font-mono text-xs text-mist transition hover:border-cyan/50 hover:text-ice"
           >
             {c.title}
           </a>
@@ -97,7 +97,7 @@ export default function Tech() {
                     <span
                       aria-hidden
                       className={cx(
-                        "absolute inset-x-0 top-0 h-px bg-gradient-to-r to-transparent opacity-0 transition group-hover:opacity-100",
+                        "absolute inset-x-0 top-0 h-px bg-linear-to-r to-transparent opacity-0 transition group-hover:opacity-100",
                         a.line,
                       )}
                     />

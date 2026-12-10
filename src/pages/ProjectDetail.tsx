@@ -39,7 +39,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
           <p className="font-mono text-xs tracking-[0.18em] text-cyan uppercase">
             {p.category} <span className="text-dim">· {p.kind}</span>
           </p>
-          <h1 className="mt-4 font-display text-[clamp(2.2rem,6vw,4.5rem)] leading-none font-medium tracking-[-0.03em] break-words">
+          <h1 className="mt-4 font-display text-[clamp(2.2rem,6vw,4.5rem)] leading-none font-medium tracking-[-0.03em] wrap-break-word">
             {p.name}
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-mist text-pretty">{p.description}</p>
@@ -65,7 +65,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
         </div>
         <ProjectVisual
           kind={p.visual}
-          className="aspect-[16/10] rounded-panel border border-white/10 lg:col-span-5"
+          className="aspect-16/10 rounded-panel border border-white/10 lg:col-span-5"
         />
       </header>
 
@@ -82,7 +82,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
               <li key={h} className="flex gap-4 text-mist">
                 <span
                   aria-hidden
-                  className="mt-3 h-px w-5 shrink-0 bg-gradient-to-r from-cyan to-violet"
+                  className="mt-3 h-px w-5 shrink-0 bg-linear-to-r from-cyan to-violet"
                 />
                 {h}
               </li>

@@ -349,7 +349,7 @@ export default function ProjectVisual({
 }) {
   return (
     <div
-      className={`relative overflow-hidden bg-gradient-to-br from-graphite/80 to-ink ${className}`}
+      className={`relative overflow-hidden bg-linear-to-br from-graphite/80 to-ink ${className}`}
     >
       <div
         aria-hidden

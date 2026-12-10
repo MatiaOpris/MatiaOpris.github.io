@@ -24,7 +24,7 @@ export default function SectionHeading({
     <header className={cx("max-w-3xl", className)}>
       <p className="mb-5 flex items-center gap-3 font-mono text-xs tracking-[0.18em] text-cyan uppercase">
         {index && <span className="text-dim">{index}</span>}
-        <span aria-hidden className="h-px w-8 bg-gradient-to-r from-cyan to-transparent" />
+        <span aria-hidden className="h-px w-8 bg-linear-to-r from-cyan to-transparent" />
         {label}
       </p>
       <Tag className="font-display text-[clamp(1.9rem,4.6vw,3.5rem)] leading-[1.08] font-medium tracking-[-0.02em] text-balance">

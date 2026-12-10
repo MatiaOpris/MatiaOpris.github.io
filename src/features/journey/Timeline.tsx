@@ -69,11 +69,11 @@ export default function Timeline({ items }: { items: JourneyItem[] }) {
     <div className="relative">
       <span
         aria-hidden
-        className="absolute top-6 bottom-6 left-[1.125rem] w-px -translate-x-1/2 bg-white/10 md:left-[11.75rem]"
+        className="absolute top-6 bottom-6 left-4.5 w-px -translate-x-1/2 bg-white/10 md:left-47"
       />
       <span
         aria-hidden
-        className="line-pulse absolute top-6 bottom-6 left-[1.125rem] w-px -translate-x-1/2 bg-gradient-to-b from-transparent via-cyan to-transparent md:left-[11.75rem]"
+        className="line-pulse absolute top-6 bottom-6 left-4.5 w-px -translate-x-1/2 bg-linear-to-b from-transparent via-cyan to-transparent md:left-47"
       />
       {/* The pulse overlay above is one continuous line; the entries sit on top of it. */}
       <ol className="relative">

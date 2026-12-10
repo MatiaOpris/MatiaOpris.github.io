@@ -54,7 +54,7 @@ export default function Projects() {
                   "min-h-10 shrink-0 rounded-full border px-4 font-mono text-xs transition",
                   on
                     ? "border-cyan bg-cyan text-obsidian shadow-[0_0_24px_-6px_rgb(101_231_255/.8)]"
-                    : "border-white/12 bg-white/[0.03] text-mist hover:border-cyan/50 hover:text-ice",
+                    : "border-white/12 bg-white/3 text-mist hover:border-cyan/50 hover:text-ice",
                 )}
               >
                 {f ?? "All"}
@@ -72,7 +72,7 @@ export default function Projects() {
               type="button"
               onClick={() => setIdeaOpen(true)}
               aria-haspopup="dialog"
-              className="group flex min-h-72 flex-col items-center justify-center gap-4 rounded-card border border-dashed border-white/20 p-8 text-center transition hover:border-cyan/60 hover:bg-cyan/[0.04]"
+              className="group flex min-h-72 flex-col items-center justify-center gap-4 rounded-card border border-dashed border-white/20 p-8 text-center transition hover:border-cyan/60 hover:bg-cyan/4"
             >
               <span className="grid size-12 place-items-center rounded-full border border-white/15 font-display text-xl text-cyan transition group-hover:scale-110 group-hover:shadow-[0_0_24px_-4px_rgb(101_231_255/.8)]">
                 +
