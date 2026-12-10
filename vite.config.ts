@@ -8,7 +8,7 @@ export default defineConfig(({ mode }) => {
   const isDev = mode === "development";
 
   return {
-    base: "/",
+    base: isDev ? "/" : "/PersonalWebsite/",
     build: {
       sourcemap: isDev ? "inline" : false,
       minify: !isDev,
