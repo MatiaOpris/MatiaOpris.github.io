@@ -64,9 +64,6 @@ export default function Projects() {
         </div>
 
         <div className="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-          {shown.map((p) => (
-            <ProjectCard key={p.slug} project={p} />
-          ))}
           {!tag && (
             <button
               type="button"
@@ -84,6 +81,9 @@ export default function Projects() {
               <span className="font-mono text-xs text-cyan">Suggest an idea →</span>
             </button>
           )}
+          {shown.map((p) => (
+            <ProjectCard key={p.slug} project={p} />
+          ))}
         </div>
         {shown.length === 0 && <p className="mt-8 text-mist">No projects match this filter yet.</p>}
 
