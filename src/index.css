@@ -358,7 +358,7 @@ html[data-motion="off"] *::after {
   border-radius: inherit;
   pointer-events: none;
   opacity: 0;
-  transition: opacity 250ms;
+  transition: opacity 250ms ease;
   background: radial-gradient(
     420px circle at var(--mx, 50%) var(--my, 0%),
     rgb(101 231 255 / 0.13),

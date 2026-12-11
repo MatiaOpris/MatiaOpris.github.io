@@ -24,7 +24,7 @@ export default function ProjectCard({ project: p }: { project: Project }) {
     >
       <ProjectVisual kind={p.visual} className="aspect-16/10" />
 
-      <div className="relative flex flex-1 flex-col p-6">
+      <div className="flex flex-1 flex-col p-6">
         <p className="font-mono text-[11px] tracking-[0.14em] text-cyan uppercase">{p.category}</p>
 
         <h3 className="mt-3 font-display text-xl font-medium tracking-tight">
