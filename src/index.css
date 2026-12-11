@@ -29,9 +29,12 @@
   --radius-panel: 1.75rem;
 
   /* Shadows */
-  --shadow-card: 0 1px 0 rgb(255 255 255 / 0.05) inset, 0 30px 60px -34px rgb(0 0 0 / 0.9);
-  --shadow-glow: 0 0 0 1px rgb(101 231 255 / 0.45), 0 14px 50px -12px rgb(101 231 255 / 0.5);
-  --shadow-violet: 0 0 0 1px rgb(121 104 255 / 0.5), 0 14px 50px -12px rgb(121 104 255 / 0.5);
+  --shadow-card:
+    0 1px 0 rgb(255 255 255 / 0.05) inset, 0 30px 60px -34px rgb(0 0 0 / 0.9);
+  --shadow-glow:
+    0 0 0 1px rgb(101 231 255 / 0.45), 0 14px 50px -12px rgb(101 231 255 / 0.5);
+  --shadow-violet:
+    0 0 0 1px rgb(121 104 255 / 0.5), 0 14px 50px -12px rgb(121 104 255 / 0.5);
 
   /* Breakpoints: sm 640 · md 768 (tablet) · lg 1024 · xl 1280 (laptop) · 2xl 1536 (desktop 1440 fits xl) */
 }
@@ -58,7 +61,16 @@
     color: #fff;
   }
 
-  :where(a, button, input, select, textarea, summary, [role="button"], [role="tab"]):focus-visible {
+  :where(
+    a,
+    button,
+    input,
+    select,
+    textarea,
+    summary,
+    [role="button"],
+    [role="tab"]
+  ):focus-visible {
     outline: 2px solid var(--color-cyan);
     outline-offset: 3px;
     border-radius: 0.5rem;
@@ -99,8 +111,16 @@ html[data-motion="off"] *::after {
   z-index: -1;
   pointer-events: none;
   background:
-    radial-gradient(60rem 36rem at 85% -8%, rgb(121 104 255 / 0.16), transparent 62%),
-    radial-gradient(48rem 30rem at 0% 18%, rgb(101 231 255 / 0.09), transparent 60%),
+    radial-gradient(
+      60rem 36rem at 85% -8%,
+      rgb(121 104 255 / 0.16),
+      transparent 62%
+    ),
+    radial-gradient(
+      48rem 30rem at 0% 18%,
+      rgb(101 231 255 / 0.09),
+      transparent 60%
+    ),
     linear-gradient(180deg, #101218 0%, #0d0f15 100%);
 }
 .bg-field::after {
@@ -111,8 +131,16 @@ html[data-motion="off"] *::after {
     linear-gradient(rgb(255 255 255 / 0.035) 1px, transparent 1px),
     linear-gradient(90deg, rgb(255 255 255 / 0.035) 1px, transparent 1px);
   background-size: 72px 72px;
-  mask-image: radial-gradient(ellipse 80% 60% at 50% 20%, #000 10%, transparent 75%);
-  -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 20%, #000 10%, transparent 75%);
+  mask-image: radial-gradient(
+    ellipse 80% 60% at 50% 20%,
+    #000 10%,
+    transparent 75%
+  );
+  -webkit-mask-image: radial-gradient(
+    ellipse 80% 60% at 50% 20%,
+    #000 10%,
+    transparent 75%
+  );
 }
 
 /* ------------------------------------------------------------------
@@ -153,7 +181,8 @@ html[data-motion="off"] *::after {
 }
 
 .lt-glow {
-  filter: drop-shadow(0 0 5px rgb(101 231 255 / 0.95)) drop-shadow(0 0 22px rgb(101 231 255 / 0.55));
+  filter: drop-shadow(0 0 5px rgb(101 231 255 / 0.95))
+    drop-shadow(0 0 22px rgb(101 231 255 / 0.55));
 }
 .lt-bolt {
   stroke-dasharray: 1 1;
@@ -269,7 +298,8 @@ html[data-motion="off"] *::after {
 }
 .core-bolt {
   animation: core-pulse 3.2s ease-in-out infinite;
-  filter: drop-shadow(0 0 14px rgb(101 231 255 / 0.65)) drop-shadow(0 0 46px rgb(121 104 255 / 0.5));
+  filter: drop-shadow(0 0 14px rgb(101 231 255 / 0.65))
+    drop-shadow(0 0 46px rgb(121 104 255 / 0.5));
 }
 @keyframes core-pulse {
   0%,
@@ -355,10 +385,11 @@ html[data-motion="off"] *::after {
   content: "";
   position: absolute;
   inset: 0;
+  z-index: 1;
   border-radius: inherit;
   pointer-events: none;
   opacity: 0;
-  transition: opacity 250ms ease;
+  transition: opacity 300ms ease;
   background: radial-gradient(
     420px circle at var(--mx, 50%) var(--my, 0%),
     rgb(101 231 255 / 0.13),
