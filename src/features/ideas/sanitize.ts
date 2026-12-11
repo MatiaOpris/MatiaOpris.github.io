@@ -40,10 +40,9 @@ export function normalizeIdea(draft: IdeaDraft): Idea {
   const from = clean(draft.from, LIMITS.from).replace(/\n/g, " ");
 
   const message = [
-    `Idea: ${title}`,
     `Type: ${draft.kind}`,
-    "",
-    details,
+    `Idea: ${title}`,
+    `Description: ${details}`,
     from ? `\nReply to: ${from}` : "",
   ]
     .join("\n")
