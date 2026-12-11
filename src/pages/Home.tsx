@@ -76,7 +76,7 @@ export default function Home() {
           </div>
 
           <div
-            className="pointer-events-none relative mx-auto w-[min(78vw,340px)] lg:col-span-4 lg:w-full lg:max-w-[420px] xl:col-span-5"
+            className="pointer-events-none relative mx-auto w-[min(78vw,340px)] overflow-hidden rounded-panel border border-cyan/45 bg-graphite/45 pt-4 shadow-[0_0_42px_-10px_rgb(101_231_255/.38)] ring-1 ring-white/10 lg:col-span-4 lg:w-full lg:max-w-[420px] xl:col-span-5"
             style={{
               transform: "translate3d(calc(var(--px, 0) * 14px), calc(var(--py, 0) * 12px), 0)",
               transition: "transform 400ms cubic-bezier(.2,.7,.2,1)",
@@ -84,12 +84,12 @@ export default function Home() {
           >
             <div
               aria-hidden
-              className="absolute inset-x-6 top-10 bottom-6 rounded-full bg-radial from-cyan/25 via-violet/15 to-transparent blur-3xl"
+              className="absolute inset-x-4 top-8 bottom-4 rounded-full bg-radial from-cyan/25 via-violet/15 to-transparent blur-3xl"
             />
             <img
               src={portrait}
               alt={`${PROFILE.name} portrait`}
-              className="relative z-10 mx-auto block w-full object-contain drop-shadow-[0_12px_36px_rgb(101_231_255/.14)] [mask-image:linear-gradient(to_bottom,black_76%,transparent_100%)]"
+              className="relative z-10 mx-auto block w-full object-contain drop-shadow-[0_12px_36px_rgb(101_231_255/.16)]"
             />
           </div>
         </div>
