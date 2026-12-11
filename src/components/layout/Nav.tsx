@@ -79,8 +79,11 @@ export default function Nav() {
             {indicator && (
               <span
                 aria-hidden
-                className="absolute inset-y-0 my-auto h-10 rounded-full border border-cyan/25 bg-cyan/10 transition-[left,width] duration-300 ease-out"
-                style={{ left: indicator.left, width: indicator.width }}
+                className="pointer-events-none absolute inset-y-0 left-0 my-auto h-10 rounded-full border border-cyan/25 bg-cyan/10 transition-[transform,width] duration-[450ms] ease-[cubic-bezier(0.22,1,0.36,1)] will-change-[transform,width]"
+                style={{
+                  transform: `translate3d(${indicator.left}px, 0, 0)`,
+                  width: indicator.width,
+                }}
               >
                 <span className="absolute inset-x-5 -bottom-px h-px bg-linear-to-r from-transparent via-cyan to-transparent" />
               </span>
@@ -91,7 +94,7 @@ export default function Nav() {
                   href={`#${item.path}`}
                   aria-current={i === activeIndex ? "page" : undefined}
                   className={cx(
-                    "relative flex h-10 items-center rounded-full px-4 text-sm font-medium transition-colors",
+                    "relative flex h-10 items-center rounded-full px-4 text-sm font-medium transition-colors duration-300 ease-out",
                     i === activeIndex ? "text-cyan" : "text-mist hover:text-ice",
                   )}
                 >
