@@ -1,4 +1,4 @@
-import { EnergyCore } from "@/features/home";
+import portrait from "@/assets/portrait.png";
 import { useParallax } from "@/lib/useParallax";
 import { ArrowRight, ArrowUpRight, GithubIcon } from "@/components/Icons";
 import { Button, SectionHeading, TechBadge, TextLink, container } from "@/components/ui";
@@ -17,9 +17,6 @@ export default function Home() {
         className="relative flex min-h-svh items-center overflow-hidden pt-28 pb-24 lg:pt-24"
       >
         <div className={`${container} relative grid items-center gap-8 lg:grid-cols-12`}>
-          {/* Decorative art: behind the text on desktop, stacked above the heading on mobile. */}
-          <EnergyCore className="pointer-events-none mx-auto aspect-square w-[min(72vw,300px)] lg:absolute lg:top-1/2 lg:right-4 lg:mx-0 lg:w-[min(46vw,640px)] lg:-translate-y-1/2" />
-
           <div className="relative z-10 lg:col-span-8 xl:col-span-7">
             <p className="inline-flex max-w-full items-center gap-3 rounded-full border border-white/10 bg-white/3 py-2 pr-4 pl-3 font-mono text-[11px] tracking-[0.16em] text-mist uppercase">
               <span
@@ -76,6 +73,24 @@ export default function Home() {
                 <ArrowUpRight width={14} height={14} />
               </a>
             </div>
+          </div>
+
+          <div
+            className="pointer-events-none relative mx-auto w-[min(78vw,340px)] lg:col-span-4 lg:w-full lg:max-w-[420px] xl:col-span-5"
+            style={{
+              transform: "translate3d(calc(var(--px, 0) * 14px), calc(var(--py, 0) * 12px), 0)",
+              transition: "transform 400ms cubic-bezier(.2,.7,.2,1)",
+            }}
+          >
+            <div
+              aria-hidden
+              className="absolute inset-x-6 top-10 bottom-6 rounded-full bg-radial from-cyan/25 via-violet/15 to-transparent blur-3xl"
+            />
+            <img
+              src={portrait}
+              alt={`${PROFILE.name} portrait`}
+              className="relative z-10 mx-auto block w-full object-contain drop-shadow-[0_12px_36px_rgb(101_231_255/.14)] [mask-image:linear-gradient(to_bottom,black_76%,transparent_100%)]"
+            />
           </div>
         </div>
 
