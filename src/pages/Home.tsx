@@ -89,7 +89,7 @@ export default function Home() {
             <img
               src={portrait}
               alt={`${PROFILE.name} portrait`}
-              className="relative z-10 h-full w-full translate-y-4 object-cover object-bottom drop-shadow-[0_12px_36px_rgb(101_231_255/.12)]"
+              className="relative z-10 h-full w-full translate-y-8 object-cover object-bottom drop-shadow-[0_12px_36px_rgb(101_231_255/.12)]"
             />
             <div
               aria-hidden
